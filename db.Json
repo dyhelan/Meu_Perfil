@@ -1,0 +1,15 @@
+{ 
+    "perfil": {
+        "nome": "dyhelan",
+        "idade":20,
+    },
+    "endereco": {
+        "rua": "Estrada do cerne",
+        "bairro": "bateias",
+        "cep": "83648000"
+    },
+    "escolaridade": {
+        "escola": "Otalipio",
+        "curso": "desenvolvimento de sistemas",
+        "conclusão": "2026"
+    }
